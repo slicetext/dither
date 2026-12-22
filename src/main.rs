@@ -39,7 +39,7 @@ fn main() {
             // 
             let quantized: u8;
             // if (new_color as i16 + error[j as usize][i as usize]) as u8 > threshold as u8 {
-            if (new_color as i16 + error[j as usize][i as usize]) as u8 > BLACK_THRESHOLD {
+            if (new_color as i16 + error[j as usize][i as usize]) > BLACK_THRESHOLD as i16 {
                 quantized = 255;
             } else {
                 quantized = 0
